@@ -1,5 +1,12 @@
 # 🛒 쇼핑 리스트
 
+[![Deploy](https://img.shields.io/website?url=https%3A%2F%2Fby-ahn.github.io%2Fshopping-list-app%2F&label=GitHub%20Pages&up_message=online&down_message=offline)](https://by-ahn.github.io/shopping-list-app/)
+[![License: MIT](https://img.shields.io/github/license/by-ahn/shopping-list-app)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/by-ahn/shopping-list-app)](https://github.com/by-ahn/shopping-list-app/commits/main)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
 살 물건을 기록하고 체크할 수 있는 간단한 쇼핑 리스트 웹 앱입니다.
 
 **👉 배포 링크: https://by-ahn.github.io/shopping-list-app/**
