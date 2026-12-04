@@ -33,3 +33,7 @@ cd shopping-list-app
 ## 배포
 
 GitHub Pages로 `main` 브랜치 루트에서 배포됩니다. `main`에 푸시하면 자동으로 다시 배포됩니다.
+
+## 라이선스
+
+이 프로젝트는 [MIT 라이선스](LICENSE)를 따릅니다.
