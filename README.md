@@ -4,6 +4,10 @@
 
 **👉 배포 링크: https://by-ahn.github.io/shopping-list-app/**
 
+## 스크린샷
+
+![쇼핑 리스트 앱 스크린샷](images/screenshot.png)
+
 ## 주요 기능
 
 - 살 물건 추가 (입력 후 Enter 또는 `추가` 버튼)
